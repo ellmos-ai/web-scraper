@@ -2,6 +2,8 @@
   "schema": "ellmos.module.v2",
   "id": "web-scraper",
   "display_name": "web-scraper",
+  "description": "Standalone web fetcher with lightweight browser control: fetch pages, pull links and forms, inspect headers, extract main content as Markdown and take screenshots. Blocks access to internal subnets.",
+  "description_i18n": {"de": "Eigenständiger Web-Abruf mit leichter Browser-Steuerung: Seiten laden, Links und Formulare ziehen, Header prüfen, Haupttext als Markdown ausgeben und Screenshots machen. Schützt vor Zugriffen auf interne Netze.", "en": "Standalone web fetcher with lightweight browser control: fetch pages, pull links and forms, inspect headers, extract main content as Markdown and take screenshots. Blocks access to internal subnets."},
   "category": "tools",
   "kind": "tool",
   "status": "development",
