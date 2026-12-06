@@ -2,7 +2,7 @@
 
 > Standalone Python web scraper and browser control, extracted from the BACH system. Fetch pages, extract links and forms, inspect headers, clean main content, and capture screenshots.
 
-Canonical repository: https://github.com/ellmos-ai/web-scraper
+Canonical repository: https://github.com/open201miles/web-scraper
 License: MIT
 Language: Python
 Runtime: Python >= 3.10

@@ -4,7 +4,7 @@
 
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
-[![CI](https://github.com/ellmos-ai/web-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/web-scraper/actions/workflows/tests.yml)
+[![CI](https://github.com/open201miles/web-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/web-scraper/actions/workflows/tests.yml)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-blue)](llms.txt)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Code style: ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
@@ -389,7 +389,7 @@ Beiträge sind herzlich willkommen! Bitte beachten Sie:
 ## 18. Sicherheitsrichtlinie, Gesetzlicher Hinweis (§ 521 BGB) & 48h-SLA
 
 ### Sicherheitsmeldungen
-Sicherheitslücken bitte vertraulich über [GitHub Security Advisories](https://github.com/ellmos-ai/web-scraper/security/advisories) oder per E-Mail an `security@open-bricks.org` und `security@ellmos.ai` melden.
+Sicherheitslücken bitte vertraulich über [GitHub Security Advisories](https://github.com/open201miles/web-scraper/security/advisories) oder per E-Mail an `security@open-bricks.org` und `security@ellmos.ai` melden.
 - **Reaktions-SLA:** Eingangsbestätigung innerhalb von 48 Stunden.
 - **Triage & Ersteinschätzung:** Innerhalb von 5 Werktagen.
 
