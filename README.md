@@ -4,7 +4,7 @@
 
 [![Ecosystem: ellmos-ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/Umbrella-open--bricks-purple.svg)](https://github.com/open-bricks)
-[![CI](https://github.com/ellmos-ai/web-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/web-scraper/actions/workflows/tests.yml)
+[![CI](https://github.com/open201miles/web-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/web-scraper/actions/workflows/tests.yml)
 [![llms.txt](https://img.shields.io/badge/llms.txt-available-blue)](llms.txt)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Code style: ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
@@ -389,7 +389,7 @@ Contributions are welcome! Please ensure:
 ## 18. Security Policy, Statutory Notice (§ 521 BGB) & 48h SLA
 
 ### Security Reporting
-Report security vulnerabilities privately via [GitHub Security Advisories](https://github.com/ellmos-ai/web-scraper/security/advisories) or via email to `security@open-bricks.org` and `security@ellmos.ai`.
+Report security vulnerabilities privately via [GitHub Security Advisories](https://github.com/open201miles/web-scraper/security/advisories) or via email to `security@open-bricks.org` and `security@ellmos.ai`.
 - **Initial Response SLA:** Within 48 hours.
 - **Triage & Assessment:** Within 5 business days.
 

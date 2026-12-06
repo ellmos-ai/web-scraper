@@ -1,6 +1,6 @@
 # web-scraper — Local Repository & Discoverability Audit Log
 
-**Target Repository:** `ellmos-ai/web-scraper`  
+**Target Repository:** `open201miles/web-scraper`  
 **Host:** ASUS-GEI  
 **Date:** 2026-09-22  
 **Audit Path:** Pfad B (Repository Discoverability, Bilingual 18-Point Navigation Architecture, Dual Mermaid Diagrams, Personas, 5-Way Matrix, SBOM & Contract Tests)  
@@ -62,7 +62,7 @@
 - **Auditor / Host:** Antigravity@ASUS-GEI / Gemini 3.8 Flash (High)
 - **Status:** PASS (Full 20/20 topics saturation, bilingual 18-point navigation parity, dual Mermaid architecture)
 - **GitHub Topics:** Saturated to 20/20 (`web-scraping`, `scraper`, `crawler`, `html-parsing`, `markdown`, `content-extraction`, `ssrf-protection`, `local-first`, `zero-dependencies`, `zero-egress`, `fail-closed`, `agent-framework`, `developer-tools`, `cli`, `python`, `screenshots`, `open-bricks`, `ellmos`, `ellmos-ai`, `trafilatura`).
-- **Canonical Homepage:** Updated to `https://github.com/ellmos-ai/web-scraper#readme`.
+- **Canonical Homepage:** Updated to `https://github.com/open201miles/web-scraper#readme`.
 - **Diagrams:** Dual Mermaid diagrams verified via `lint_mermaid.py`:
   - Architecture & Pre-Flight Security Gate Topology (`flowchart TD`)
   - End-to-End Scraping & SSRF Protection Lifecycle (`sequenceDiagram` with autonumber and 0 unquoted semicolons)

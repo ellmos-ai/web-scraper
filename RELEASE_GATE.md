@@ -34,5 +34,5 @@
 
 ## Decision
 
-Repository `ellmos-ai/web-scraper` set to **public** on 2026-07-05 after a
+Repository `open201miles/web-scraper` set to **public** on 2026-07-05 after a
 passing gate check.

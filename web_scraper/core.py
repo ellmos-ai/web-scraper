@@ -57,7 +57,7 @@ __all__ = [
     "main",
 ]
 
-DEFAULT_USER_AGENT = "Mozilla/5.0 (compatible; web-scraper/0.1; +https://github.com/ellmos-ai/web-scraper)"
+DEFAULT_USER_AGENT = "Mozilla/5.0 (compatible; web-scraper/0.1; +https://github.com/open201miles/web-scraper)"
 DEFAULT_TIMEOUT = 20
 DEFAULT_MAX_BYTES = 5_000_000  # 5 MB Schutz gegen Riesen-Downloads
 DEFAULT_MAX_REDIRECTS = 10

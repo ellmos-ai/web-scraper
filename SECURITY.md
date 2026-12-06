@@ -35,7 +35,7 @@
 
 If you discover a security vulnerability or bypass in `web-scraper`, please report it privately:
 
-1. **GitHub Security Advisory (Preferred):** Open a private report at [ellmos-ai/web-scraper Security Advisories](https://github.com/ellmos-ai/web-scraper/security/advisories).
+1. **GitHub Security Advisory (Preferred):** Open a private report at [open201miles/web-scraper Security Advisories](https://github.com/open201miles/web-scraper/security/advisories).
 2. **Email Contacts:** Send vulnerability details to `security@open-bricks.org` and `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
 
 **Service Level Agreement (SLA):**
@@ -73,7 +73,7 @@ Please do not disclose potential vulnerabilities publicly in issues or pull requ
 
 Wenn Sie eine Sicherheitslücke oder Schwachstelle in `web-scraper` entdecken, melden Sie diese bitte vertraulich:
 
-1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie einen privaten Bericht unter [ellmos-ai/web-scraper Security Advisories](https://github.com/ellmos-ai/web-scraper/security/advisories).
+1. **GitHub Security Advisory (Bevorzugt):** Erstellen Sie einen privaten Bericht unter [open201miles/web-scraper Security Advisories](https://github.com/open201miles/web-scraper/security/advisories).
 2. **E-Mail-Kontakte:** Senden Sie die Details an `security@open-bricks.org` und `security@ellmos.ai` (CC: `lukas@open-bricks.org`, `support@lukasgeiger.com`).
 
 **Service Level Agreement (SLA):**

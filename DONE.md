@@ -10,4 +10,4 @@ Erledigte Wartungs- und Release-Hygiene-Punkte für dieses Modul.
 ## 2026-07-05
 
 - Public-Release-Gate bestanden: 10 PASS, 0 FAIL, 0 WARN.
-- Repository `ellmos-ai/web-scraper` nach erfolgreichem Gate öffentlich gesetzt.
+- Repository `open201miles/web-scraper` nach erfolgreichem Gate öffentlich gesetzt.

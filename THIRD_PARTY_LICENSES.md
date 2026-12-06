@@ -1,6 +1,6 @@
 # Third-Party Software & Licenses (SBOM)
 
-**Repository:** `ellmos-ai/web-scraper`  
+**Repository:** `open201miles/web-scraper`  
 **Product:** web-scraper — Standalone SSRF-Guarded Web Scraper & Headless Content Extractor  
 **Release Version:** 0.1.1  
 **Author / Maintainer:** Lukas Geiger / ellmos-ai / open-bricks  
